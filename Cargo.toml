@@ -1,0 +1,10 @@
+[package]
+name = "matchmaker_5v5"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dashmap = "6.2.1"
+itertools = "0.14.0"
+rand = "0.10.1"
+tokio = { version = "1.52.3", features = ["full"] }
